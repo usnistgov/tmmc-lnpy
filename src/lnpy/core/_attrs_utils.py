@@ -80,7 +80,7 @@ class MyAttrsMixin:
 
     def asdict(self) -> dict[str, Any]:
         """Convert object to dictionary."""
-        return attrs.asdict(self, filter=_get_smart_filter(self))  # type: ignore[arg-type]
+        return attrs.asdict(self, filter=_get_smart_filter(self))  # type: ignore[arg-type]  # ty: ignore[invalid-argument-type]
 
     def new_like(self, **kws: Any) -> Self:
         """
