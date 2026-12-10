@@ -579,7 +579,7 @@ def table_updown(rng: np.random.Generator) -> pd.DataFrame:
 
 def test_assign_delta_assign_lnpi_from_updown(table_updown: pd.DataFrame) -> None:
     # pyrefly: ignore [missing-attribute]
-    delta_lnpi = np.log(  # type: ignore[attr-defined]
+    delta_lnpi = np.log(  # type: ignore[attr-defined]  # pylint: disable=no-member
         table_updown["prob_up"].shift(1) / table_updown["prob_down"]
     ).fillna(0.0)  # pyright: ignore[reportAttributeAccessIssue]  # ty: ignore[missing-attribute]
 
