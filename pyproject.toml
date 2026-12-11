@@ -593,6 +593,7 @@ filterwarnings = [
     "ignore: This process:DeprecationWarning",
     "ignore: importing 'Const' from 'astroid':DeprecationWarning",
     "ignore: lnPi is deprecated.  Please transition to using lnpy instead:DeprecationWarning",
+    "ignore: ast.Num is deprecated:DeprecationWarning",
 ]
 log_level = "INFO"
 log_cli_level = "INFO"
