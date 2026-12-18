@@ -888,7 +888,7 @@ class BuildPhasesBase:
 
 
 @docfiller_local
-class BuildPhases_mu(BuildPhasesBase):  # ruff:ignore[invalid-class-name]
+class BuildPhases_mu(BuildPhasesBase):  # ruff:ignore[non-camel-case-class-name]
     """
     create phases from scalar value of mu for fixed value of mu for other species
 
@@ -909,7 +909,7 @@ class BuildPhases_mu(BuildPhasesBase):  # ruff:ignore[invalid-class-name]
 
 
 @docfiller_local
-class BuildPhases_dmu(BuildPhasesBase):  # ruff:ignore[invalid-class-name]
+class BuildPhases_dmu(BuildPhasesBase):  # ruff:ignore[non-camel-case-class-name]
     """
     Create phases from scalar value of mu at fixed value of dmu for other species
 
@@ -928,7 +928,7 @@ class BuildPhases_dmu(BuildPhasesBase):  # ruff:ignore[invalid-class-name]
         return self.dlnz + lnz_index
 
 
-class BuildPhases_Fixed_betaOmega(BuildPhasesBase):  # ruff:ignore[invalid-class-name]
+class BuildPhases_Fixed_betaOmega(BuildPhasesBase):  # ruff:ignore[non-camel-case-class-name]
     """
     Here, None is the index we will set.
     Free_index is the one which will be varied to reach specified beta_omega

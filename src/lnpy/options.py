@@ -122,7 +122,7 @@ _VALIDATORS: Validators = {
 _SETTERS: dict[str, Any] = {}
 
 
-class set_options:  # ruff:ignore[invalid-class-name]
+class set_options:  # ruff:ignore[non-camel-case-class-name]
     """
     Set options for xarray in a controlled context.
     Currently supported options:
@@ -173,7 +173,7 @@ class set_options:  # ruff:ignore[invalid-class-name]
 
     def __exit__(
         self,
-        type: type[BaseException] | None,  # ruff:ignore[builtin-argument-shadowing]
+        type: type[BaseException] | None,  # ruff:ignore[builtin-parameter-shadowing]
         value: BaseException | None,
         traceback: TracebackType | None,
     ) -> None:

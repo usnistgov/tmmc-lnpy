@@ -100,7 +100,7 @@ def _convert_lnz(lnz: ArrayLike) -> NDArray[np.float64]:
     return np.atleast_1d(lnz).astype(np.float64)
 
 
-def _validate_data(self_: Any, attribute: Any, data: NDArrayAny) -> None:  # ruff:ignore[unused-function-argument]
+def _validate_data(self_: Any, attribute: Any, data: NDArrayAny) -> None:  # ruff:ignore[unused-function-parameter]
     if data.ndim != len(self_.lnz):
         msg = f"Length of {self_.lnz=} must be {data.ndim}"
         raise ValueError(msg)
@@ -110,7 +110,7 @@ def _validate_data(self_: Any, attribute: Any, data: NDArrayAny) -> None:  # ruf
 @attrs.frozen(
     eq=False, kw_only=True, init=False
 )  # use eq=False to make hashable by object
-class lnPiArray(MyAttrsMixin):  # ruff:ignore[invalid-class-name]
+class lnPiArray(MyAttrsMixin):  # ruff:ignore[non-camel-case-class-name]
     """
     Wrapper on lnPi lnPiArray
 
@@ -187,7 +187,7 @@ class lnPiArray(MyAttrsMixin):  # ruff:ignore[invalid-class-name]
 
 
 # * Masked lnPi object -----------------------------------------------------------------
-def _validate_mask(self_: Any, attribute: Any, mask: NDArray[np.bool_]) -> None:  # ruff:ignore[unused-function-argument]
+def _validate_mask(self_: Any, attribute: Any, mask: NDArray[np.bool_]) -> None:  # ruff:ignore[unused-function-parameter]
     if mask.shape != self_.base.data.shape:
         msg = f"{mask.shape=} must be {self_.base.data.shape}."
         raise ValueError(msg)
@@ -195,7 +195,7 @@ def _validate_mask(self_: Any, attribute: Any, mask: NDArray[np.bool_]) -> None:
 
 @docfiller.decorate  # ruff:ignore[too-many-public-methods]
 @attrs.define(frozen=True, eq=False, init=False)
-class lnPiMasked(AccessorMixin, MyAttrsMixin):  # ruff:ignore[invalid-class-name]
+class lnPiMasked(AccessorMixin, MyAttrsMixin):  # ruff:ignore[non-camel-case-class-name]
     """
     Masked array like wrapper for lnPi data.
 

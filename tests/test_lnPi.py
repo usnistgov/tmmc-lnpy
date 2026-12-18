@@ -11,12 +11,12 @@ import lnpy.examples
 
 # get meta data
 @pytest.fixture(scope="session")
-def ref(ref_lnPi):  # ruff:ignore[invalid-argument-name]
+def ref(ref_lnPi):  # ruff:ignore[non-lowercase-parameter-name]
     return ref_lnPi
 
 
 @pytest.fixture(scope="session")
-def path_data(path_data_lnPi):  # ruff:ignore[invalid-argument-name]
+def path_data(path_data_lnPi):  # ruff:ignore[non-lowercase-parameter-name]
     return path_data_lnPi
 
 

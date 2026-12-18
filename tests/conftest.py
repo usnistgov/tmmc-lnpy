@@ -75,12 +75,12 @@ def get_ref(
 
 
 @pytest.fixture(scope="session")
-def path_data_lnPi():  # ruff:ignore[invalid-function-name]
+def path_data_lnPi():  # ruff:ignore[non-lowercase-function-name]
     return Path(__file__).parent / "../examples/archived/LJ_cfs_2.5sig"
 
 
 @pytest.fixture(scope="session")
-def ref_lnPi(path_data_lnPi):  # ruff:ignore[invalid-function-name, invalid-argument-name]
+def ref_lnPi(path_data_lnPi):  # ruff:ignore[non-lowercase-function-name, non-lowercase-parameter-name]
     import lnPi
 
     path_data = path_data_lnPi

@@ -1,5 +1,5 @@
 """Config for doctests and test collection"""
-# ruff:file-ignore[undocumented-public-function,missing-type-function-argument,missing-return-type-public-function]
+# ruff:file-ignore[undocumented-public-function,unannotated-parameter,missing-return-annotation-for-public-function]
 
 from functools import lru_cache
 
@@ -7,7 +7,7 @@ import numpy as np
 import pytest
 
 
-def pytest_configure(config) -> None:  # ruff:ignore[unused-function-argument]
+def pytest_configure(config) -> None:  # ruff:ignore[unused-function-parameter]
     np.set_printoptions(precision=4, suppress=True)
 
 
