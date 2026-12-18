@@ -39,7 +39,7 @@ class WatershedKwargs(TypedDict, total=False):
     connectivity: int | NDArrayAny | None
 
 
-class wFreeEnergyKwargs(TypedDict, total=False):  # ruff:ignore[invalid-class-name]
+class wFreeEnergyKwargs(TypedDict, total=False):  # ruff:ignore[non-camel-case-class-name]
     """
     Keywords to :meth:`.wFreeEnergy.from_labels`
 

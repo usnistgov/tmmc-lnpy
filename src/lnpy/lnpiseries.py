@@ -119,7 +119,7 @@ class _LocIndexer:
 
 
 # @SeriesWrapper.decorate_accessor("iloc")
-class _iLocIndexer:  # ruff:ignore[invalid-class-name]
+class _iLocIndexer:  # ruff:ignore[non-camel-case-class-name]
     """
     Indexer by position.
 
@@ -169,7 +169,7 @@ class _Query:
 
 
 # @SeriesWrapper.decorate_accessor("zloc")
-class _LocIndexer_unstack_zloc:  # ruff:ignore[invalid-class-name]
+class _LocIndexer_unstack_zloc:  # ruff:ignore[non-camel-case-class-name]
     """positional indexer for everything but phase"""
 
     def __init__(
@@ -196,7 +196,7 @@ class _LocIndexer_unstack_zloc:  # ruff:ignore[invalid-class-name]
 
 
 # @SeriesWrapper.decorate_accessor("mloc")
-class _LocIndexer_unstack_mloc:  # ruff:ignore[invalid-class-name]
+class _LocIndexer_unstack_mloc:  # ruff:ignore[non-camel-case-class-name]
     """indexer with pandas index"""
 
     def __init__(
@@ -236,7 +236,7 @@ class _LocIndexer_unstack_mloc:  # ruff:ignore[invalid-class-name]
 
 
 @attrs.define(frozen=True, init=False)  # ruff:ignore[too-many-public-methods]
-class lnPiCollection(AccessorMixin, MyAttrsMixin):  # ruff:ignore[invalid-class-name]
+class lnPiCollection(AccessorMixin, MyAttrsMixin):  # ruff:ignore[non-camel-case-class-name]
     r"""
     Wrapper around :class:`pandas.Series` for collection of :class:`~lnpy.lnpidata.lnPiMasked` objects.
 
@@ -1161,7 +1161,7 @@ class lnPiCollection(AccessorMixin, MyAttrsMixin):  # ruff:ignore[invalid-class-
         return wFreeEnergyPhases(self)
 
     @property
-    def wlnPi(self) -> lnpienergy.wFreeEnergyCollection:  # ruff:ignore[invalid-function-name]
+    def wlnPi(self) -> lnpienergy.wFreeEnergyCollection:  # ruff:ignore[non-lowercase-function-name]
         """
         Deprecated accessor to :class:`~lnpy.lnpienergy.wFreeEnergyCollection` from :attr:`wlnPi`.
 
@@ -1174,7 +1174,7 @@ class lnPiCollection(AccessorMixin, MyAttrsMixin):  # ruff:ignore[invalid-class-
         return self.wfe
 
     @property
-    def wlnPi_single(self) -> lnpienergy.wFreeEnergyPhases:  # ruff:ignore[invalid-function-name]
+    def wlnPi_single(self) -> lnpienergy.wFreeEnergyPhases:  # ruff:ignore[non-lowercase-function-name]
         """
         Deprecated accessor to :class:`~lnpy.lnpienergy.wFreeEnergyPhases` from :attr:`wlnPi_single`.
 

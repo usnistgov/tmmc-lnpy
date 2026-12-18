@@ -1,5 +1,5 @@
 # pyright: reportPrivateUsage=false
-# ruff:file-ignore[invalid-function-name,invalid-argument-name,non-lowercase-variable-in-function]
+# ruff:file-ignore[non-lowercase-function-name,non-lowercase-parameter-name,non-lowercase-variable-in-function]
 """
 Ensemble averages (:mod:`~lnpy.ensembles`)
 ==========================================
@@ -126,7 +126,7 @@ class LogPiWrapper:
         n_name: str = "n",
         lnz_name: str = "lnz",
         comp_name: str = "component",
-        phase_name: str = "phase",  # ruff:ignore[unused-method-argument]
+        phase_name: str = "phase",  # ruff:ignore[unused-method-parameter]
     ) -> None:
         self.shape = shape
         self.ndim = len(shape)
@@ -412,7 +412,7 @@ class GrandCanonicalEnsemble:  # ruff:ignore[too-many-public-methods]
             x = xr.DataArray(x, dims=self.dims_n)
         return x
 
-    def _mean_pi(self, x: xr.DataArray, **kwargs: Any) -> xr.DataArray:  # ruff:ignore[unused-method-argument]
+    def _mean_pi(self, x: xr.DataArray, **kwargs: Any) -> xr.DataArray:  # ruff:ignore[unused-method-parameter]
         return validate.dataarray(
             xr_dot(self.pi_norm, x, dim=self.dims_n, **self.xarray_dot_kws),
         )
@@ -834,7 +834,7 @@ class GrandCanonicalEnsemble:  # ruff:ignore[too-many-public-methods]
                     if callable(v):
                         v = v()
                     out.append(validate.dataarray(v))
-            except Exception:  # ruff:ignore[blind-except, try-except-pass]  # pylint: disable=broad-exception-caught
+            except Exception:  # ruff:ignore[catch-exception-or-base-exception, try-except-pass]  # pylint: disable=broad-exception-caught
                 pass
 
         ds: xr.Dataset = xr.merge(out, compat="no_conflicts")
@@ -853,7 +853,7 @@ class GrandCanonicalEnsemble:  # ruff:ignore[too-many-public-methods]
                     ds
                     .where(mask)
                     .max("phase")
-                    .assign_coords(phase=lambda x: phase[mask.argmax("phase")])  # ruff:ignore[unused-lambda-argument]
+                    .assign_coords(phase=lambda x: phase[mask.argmax("phase")])  # ruff:ignore[unused-lambda-parameter]
                 )
 
         if dim_to_suffix is not None:
@@ -1127,7 +1127,7 @@ class CanonicalEnsemble:
                 if callable(v):
                     v = v()
                 out.append(validate.dataarray(v))
-            except Exception:  # ruff:ignore[blind-except, try-except-pass]  # pylint: disable=broad-exception-caught
+            except Exception:  # ruff:ignore[catch-exception-or-base-exception, try-except-pass]  # pylint: disable=broad-exception-caught
                 pass
 
         ds = xr.merge(out, compat="no_conflicts")

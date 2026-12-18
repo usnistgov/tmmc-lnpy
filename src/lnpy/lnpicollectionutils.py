@@ -475,7 +475,7 @@ def limited_collection(
                 )
                 if o["converged"]:
                     lnz_min = p_min.iloc[0].lnz[build_phases.index] - dlnz
-            except Exception:  # ruff:ignore[blind-except, try-except-pass]
+            except Exception:  # ruff:ignore[catch-exception-or-base-exception, try-except-pass]
                 pass
 
         if edge_distance_min is not None:
@@ -490,7 +490,7 @@ def limited_collection(
                     **lnz_max_kws,
                 )
                 lnz_max = p_max.iloc[0].lnz[build_phases.index]
-            except Exception:  # ruff:ignore[blind-except, try-except-pass]
+            except Exception:  # ruff:ignore[catch-exception-or-base-exception, try-except-pass]
                 pass
 
     lnzs = lnzs[(lnzs >= lnz_min) & (lnzs <= lnz_max)]

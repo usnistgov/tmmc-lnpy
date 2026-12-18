@@ -377,7 +377,7 @@ def merge_regions(
 
 
 @docfiller.decorate
-class wFreeEnergy:  # ruff:ignore[invalid-class-name]
+class wFreeEnergy:  # ruff:ignore[non-camel-case-class-name]
     r"""
     Analysis of local free energy :math:`w = \beta f = - \ln \Pi`.
 
@@ -657,7 +657,7 @@ def _get_w_data(index: pd.MultiIndex, w: wFreeEnergy) -> dict[str, pd.Series[Any
     }  # [index_map, w.w_argtran]}
 
 
-class wFreeEnergyCollectionBase:  # ruff:ignore[invalid-class-name]
+class wFreeEnergyCollectionBase:  # ruff:ignore[non-camel-case-class-name]
     """Base class for Free energy collection calculations."""
 
     def __init__(self, parent: lnPiCollection) -> None:
@@ -765,7 +765,7 @@ class wFreeEnergyCollectionBase:  # ruff:ignore[invalid-class-name]
         return delta_w.min("phase_nebr").fillna(0.0)
 
 
-class wFreeEnergyCollection(wFreeEnergyCollectionBase):  # ruff:ignore[invalid-class-name]
+class wFreeEnergyCollection(wFreeEnergyCollectionBase):  # ruff:ignore[non-camel-case-class-name]
     r"""
     Calculate the transition free energies for a :class:`lnpy.lnpiseries.lnPiCollection`.
 
@@ -788,7 +788,7 @@ class wFreeEnergyCollection(wFreeEnergyCollectionBase):  # ruff:ignore[invalid-c
 
 
 # @lnPiCollection.decorate_accessor("wfe_phases")
-class wFreeEnergyPhases(wFreeEnergyCollectionBase):  # ruff:ignore[invalid-class-name]
+class wFreeEnergyPhases(wFreeEnergyCollectionBase):  # ruff:ignore[non-camel-case-class-name]
     """
     Stripped down version of :class:`wFreeEnergyCollection` for single phase grouping.
 
