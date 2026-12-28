@@ -925,7 +925,7 @@ class BuildPhases_dmu(BuildPhasesBase):  # ruff:ignore[non-camel-case-class-name
 
     @override
     def _get_lnz(self, lnz_index: float) -> NDArrayAny:
-        return self.dlnz + lnz_index
+        return self.dlnz + lnz_index  # type: ignore[no-any-return]
 
 
 class BuildPhases_Fixed_betaOmega(BuildPhasesBase):  # ruff:ignore[non-camel-case-class-name]
