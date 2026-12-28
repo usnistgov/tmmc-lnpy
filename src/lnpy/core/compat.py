@@ -10,6 +10,7 @@ import numpy as np
 
 if TYPE_CHECKING:
     from collections.abc import Hashable, Iterable
+    from types import EllipsisType
     from typing import Any
 
     from scipy.optimize import RootResults
@@ -32,7 +33,7 @@ __all__ = ["resources", "rootresults", "xr_dot"]
 
 def xr_dot(
     *arrays: Any,
-    dim: str | Iterable[Hashable] | "ellipsis" | None = None,  # ruff:ignore[undefined-name, quoted-annotation]  # pyrefly: ignore[unknown-name]
+    dim: str | Iterable[Hashable] | EllipsisType | None = None,
     **kwargs: Any,
 ) -> Any:
     """
